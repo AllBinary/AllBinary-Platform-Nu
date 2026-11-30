@@ -1,0 +1,245 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.category
+# jclass CategoryAbstractFactory extends Object implements CategoryFactoryInterface
+# jfield CategoryAbstractFactory logUtil commonStrings
+# jglobal CategoryAbstractFactory__sinit int 0
+def CategoryAbstractFactory__clinit [] {
+    if ((jgg "CategoryAbstractFactory__sinit") != 0) {
+        return 0
+    }
+    jgs "CategoryAbstractFactory__sinit" 1
+    Object__clinit
+    return 0
+}
+def CategoryAbstractFactory__initFields [this: int] {
+    CategoryAbstractFactory__uset_logUtil $this (LogUtil__s_getInstance_0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    CategoryAbstractFactory__uset_commonStrings $this (CommonStrings__s_getInstance_0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def CategoryAbstractFactory__init_0 [this: int] {
+    Object__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    CategoryAbstractFactory__initFields $this
+    return 0
+}
+def CategoryAbstractFactory__new_0 [] {
+    CategoryAbstractFactory__clinit
+    mut this = jnew $jcid_CategoryAbstractFactory $jsize_CategoryAbstractFactory
+    CategoryAbstractFactory__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def CategoryAbstractFactory__m_getRootInstance_0 [this: int] {
+    jthrow (RuntimeException__new_0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def CategoryAbstractFactory__m_getRootInstance_1__pO [this: int, p_categoryAbPath: int] {
+    mut l_categoryAbPath = $p_categoryAbPath
+    jthrow (RuntimeException__new_0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO [this: int, p_node: int] {
+    mut l_node = $p_node
+    jthrow (RuntimeException__new_0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def CategoryAbstractFactory__m_getInstance_1__pS [this: int, p_categoryName: int] {
+    mut l_categoryName = $p_categoryName
+    loop {
+        if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_CATEGORY (LogConfigTypeFactory__s_getInstance_0))) != 0) {
+            jm_putF_3__hSOS (CategoryAbstractFactory__uget_logUtil $this) (jgetf_START (CategoryAbstractFactory__uget_commonStrings $this)) $this (jr_str (jr_lit "jls_585ce36e6a01d267" [103 101 116 73 110 115 116 97 110 99 101 40 83 116 114 105 110 103 41]))
+            if ((jgg "jexc") != 0) {
+                break
+            }
+        }
+        mut l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1 $l_categoryName
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        return (Category__new_1 $l_categoryPropertiesFactoryInterface)
+        break
+    }
+    if (((jgg "jexc") != 0) and (jr_catch $jcid_Exception)) {
+        mut l_e = (jgg "jexc")
+        jgs "jexc" 0
+        if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_ENTITYFACTORYERROR (LogConfigTypeFactory__s_getInstance_0))) != 0) {
+            jm_put_4__hSOSU (CategoryAbstractFactory__uget_logUtil $this) (jgetf_EXCEPTION (CategoryAbstractFactory__uget_commonStrings $this)) $this (jr_str (jr_lit "jls_88d3573b647a24f3" [103 101 116 73 110 115 116 97 110 99 101 40 83 116 114 105 110 103 44 32 105 110 116 41])) $l_e
+            if ((jgg "jexc") != 0) {
+                return 0
+            }
+        }
+        return 0
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def CategoryAbstractFactory__m_getInstance_3__pOOS [this: int, p_rootCategoryInterface: int, p_parentCategoryInterface: int, p_categoryName: int] {
+    mut l_rootCategoryInterface = $p_rootCategoryInterface
+    mut l_parentCategoryInterface = $p_parentCategoryInterface
+    mut l_categoryName = $p_categoryName
+    loop {
+        if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_CATEGORY (LogConfigTypeFactory__s_getInstance_0))) != 0) {
+            jm_putF_3__hSOS (CategoryAbstractFactory__uget_logUtil $this) (jgetf_START (CategoryAbstractFactory__uget_commonStrings $this)) $this (jr_str (jr_lit "jls_be02dc82fcfbbd62" [103 101 116 73 110 115 116 97 110 99 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 83 116 114 105 110 103 41]))
+            if ((jgg "jexc") != 0) {
+                break
+            }
+        }
+        mut l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1 $l_categoryName
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        return (Category__new_3 $l_rootCategoryInterface $l_parentCategoryInterface $l_categoryPropertiesFactoryInterface)
+        break
+    }
+    if (((jgg "jexc") != 0) and (jr_catch $jcid_Exception)) {
+        mut l_e = (jgg "jexc")
+        jgs "jexc" 0
+        if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_ENTITYFACTORYERROR (LogConfigTypeFactory__s_getInstance_0))) != 0) {
+            jm_put_4__hSOSU (CategoryAbstractFactory__uget_logUtil $this) (jgetf_EXCEPTION (CategoryAbstractFactory__uget_commonStrings $this)) $this (jr_str (jr_lit "jls_9afddf4e586a3b1b" [103 101 116 73 110 115 116 97 110 99 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 32 44 32 83 116 114 105 110 103 44 32 105 110 116 41])) $l_e
+            if ((jgg "jexc") != 0) {
+                return 0
+            }
+        }
+        return 0
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def CategoryAbstractFactory__m_getInstance_1__pO [this: int, p_node: int] {
+    mut l_node = $p_node
+    loop {
+        if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_CATEGORY (LogConfigTypeFactory__s_getInstance_0))) != 0) {
+            jm_putF_3__hSOS (CategoryAbstractFactory__uget_logUtil $this) (jgetf_START (CategoryAbstractFactory__uget_commonStrings $this)) $this (jr_str (jr_lit "jls_f5ce94ed942e0d60" [103 101 116 73 110 115 116 97 110 99 101 40 78 111 100 101 41]))
+            if ((jgg "jexc") != 0) {
+                break
+            }
+        }
+        mut l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1 $l_node
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        return (Category__new_1 $l_categoryPropertiesFactoryInterface)
+        break
+    }
+    if (((jgg "jexc") != 0) and (jr_catch $jcid_Exception)) {
+        mut l_e = (jgg "jexc")
+        jgs "jexc" 0
+        if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_ENTITYFACTORYERROR (LogConfigTypeFactory__s_getInstance_0))) != 0) {
+            jm_put_4__hSOSU (CategoryAbstractFactory__uget_logUtil $this) (jgetf_EXCEPTION (CategoryAbstractFactory__uget_commonStrings $this)) $this (jr_str (jr_lit "jls_4de9d0474640deef" [103 101 116 73 110 115 116 97 110 99 101 40 78 111 100 101 44 32 105 110 116 41])) $l_e
+            if ((jgg "jexc") != 0) {
+                return 0
+            }
+        }
+        return 0
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def CategoryAbstractFactory__m_getInstance_3__pOOO [this: int, p_rootCategoryInterface: int, p_parentCategoryInterface: int, p_node: int] {
+    mut l_rootCategoryInterface = $p_rootCategoryInterface
+    mut l_parentCategoryInterface = $p_parentCategoryInterface
+    mut l_node = $p_node
+    loop {
+        if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_CATEGORY (LogConfigTypeFactory__s_getInstance_0))) != 0) {
+            jm_putF_3__hSOS (CategoryAbstractFactory__uget_logUtil $this) (jgetf_START (CategoryAbstractFactory__uget_commonStrings $this)) $this (jr_str (jr_lit "jls_852671fa2497842a" [103 101 116 73 110 115 116 97 110 99 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 78 111 100 101 41]))
+            if ((jgg "jexc") != 0) {
+                break
+            }
+        }
+        mut l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1 $l_node
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        return (Category__new_3 $l_rootCategoryInterface $l_parentCategoryInterface $l_categoryPropertiesFactoryInterface)
+        break
+    }
+    if (((jgg "jexc") != 0) and (jr_catch $jcid_Exception)) {
+        mut l_e = (jgg "jexc")
+        jgs "jexc" 0
+        if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_ENTITYFACTORYERROR (LogConfigTypeFactory__s_getInstance_0))) != 0) {
+            jm_put_4__hSOSU (CategoryAbstractFactory__uget_logUtil $this) (jgetf_EXCEPTION (CategoryAbstractFactory__uget_commonStrings $this)) $this (jr_str (jr_lit "jls_d49eb6a03f9c7925" [103 101 116 73 110 115 116 97 110 99 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 78 111 100 101 44 32 105 110 116 41])) $l_e
+            if ((jgg "jexc") != 0) {
+                return 0
+            }
+        }
+        return 0
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def CategoryAbstractFactory__m_getInstance_3__pOOO [this: int, p_rootCategoryInterface: int, p_parentCategoryInterface: int, p_categoryPropertiesHashMap: int] {
+    mut l_rootCategoryInterface = $p_rootCategoryInterface
+    mut l_parentCategoryInterface = $p_parentCategoryInterface
+    mut l_categoryPropertiesHashMap = $p_categoryPropertiesHashMap
+    loop {
+        if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_CATEGORY (LogConfigTypeFactory__s_getInstance_0))) != 0) {
+            jm_putF_3__hSOS (CategoryAbstractFactory__uget_logUtil $this) (jgetf_START (CategoryAbstractFactory__uget_commonStrings $this)) $this (jr_str (jr_lit "jls_33bda21a06dc4263" [103 101 116 73 110 115 116 97 110 99 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 72 97 115 104 77 97 112 41]))
+            if ((jgg "jexc") != 0) {
+                break
+            }
+        }
+        mut l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1 $l_categoryPropertiesHashMap
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        return (Category__new_3 $l_rootCategoryInterface $l_parentCategoryInterface $l_categoryPropertiesFactoryInterface)
+        break
+    }
+    if (((jgg "jexc") != 0) and (jr_catch $jcid_Exception)) {
+        mut l_e = (jgg "jexc")
+        jgs "jexc" 0
+        if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_CATEGORYERROR (LogConfigTypeFactory__s_getInstance_0))) != 0) {
+            jm_put_4__hSOSU (CategoryAbstractFactory__uget_logUtil $this) (jgetf_EXCEPTION (CategoryAbstractFactory__uget_commonStrings $this)) $this (jr_str (jr_lit "jls_33bda21a06dc4263" [103 101 116 73 110 115 116 97 110 99 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 72 97 115 104 77 97 112 41])) $l_e
+            if ((jgg "jexc") != 0) {
+                return 0
+            }
+        }
+        return 0
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+

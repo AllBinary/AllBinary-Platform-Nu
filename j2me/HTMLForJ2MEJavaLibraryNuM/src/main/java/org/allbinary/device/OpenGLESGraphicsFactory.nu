@@ -1,0 +1,36 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.device
+# jclass OpenGLESGraphicsFactory extends Object
+# jglobal OpenGLESGraphicsFactory__sinit int 0
+def OpenGLESGraphicsFactory__clinit [] {
+    if ((jgg "OpenGLESGraphicsFactory__sinit") != 0) {
+        return 0
+    }
+    jgs "OpenGLESGraphicsFactory__sinit" 1
+    Object__clinit
+    return 0
+}
+def OpenGLESGraphicsFactory__initFields [this: int] {
+    return 0
+}
+def OpenGLESGraphicsFactory__init_0 [this: int] {
+    Object__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return (OpenGLESGraphicsFactory__initFields $this)
+}
+def OpenGLESGraphicsFactory__new_0 [] {
+    OpenGLESGraphicsFactory__clinit
+    mut this = jnew $jcid_OpenGLESGraphicsFactory $jsize_OpenGLESGraphicsFactory
+    OpenGLESGraphicsFactory__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def OpenGLESGraphicsFactory__m_getOpenGLESGraphicsInstance_0 [this: int] {
+    return 0
+    return 0
+}
+

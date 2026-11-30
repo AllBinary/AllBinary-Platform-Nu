@@ -1,0 +1,116 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.midlet
+# jclass ProgressMidlet extends AllBinaryMidlet
+# jfield ProgressMidlet logUtil abeClientInformation
+# jglobal ProgressMidlet__sinit int 0
+def ProgressMidlet__clinit [] {
+    if ((jgg "ProgressMidlet__sinit") != 0) {
+        return 0
+    }
+    jgs "ProgressMidlet__sinit" 1
+    AllBinaryMidlet__clinit
+    return 0
+}
+def ProgressMidlet__initFields [this: int] {
+    ProgressMidlet__uset_logUtil $this (LogUtil__s_getInstance_0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def ProgressMidlet__init_1 [this: int, p_clientInformationFactory: int] {
+    mut l_clientInformationFactory = $p_clientInformationFactory
+    AllBinaryMidlet__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    ProgressMidlet__initFields $this
+    jm_preInit_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    ProgressMidlet__uset_abeClientInformation $this (jm_getInstance_0 $l_clientInformationFactory)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def ProgressMidlet__new_1 [p_clientInformationFactory: int] {
+    ProgressMidlet__clinit
+    mut this = jnew $jcid_ProgressMidlet $jsize_ProgressMidlet
+    ProgressMidlet__init_1 $this $p_clientInformationFactory
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def ProgressMidlet__m_preInit_0 [this: int] {
+    return 0
+}
+def ProgressMidlet__m_exitProgress_1__pZ [this: int, p_isProgress: int] {
+    mut l_isProgress = $p_isProgress
+    mut l_processor = jm_getExitInstance_1__hO (MidletExitProcessorFactory__s_getInstance_0) $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    loop {
+        mut l_primaryThreadPool = PrimaryThreadPool__s_getInstance_0
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        mut l_runnable = ExitRunnable__new_3 $this $l_processor $l_isProgress
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        jm_runTask_1__hO $l_primaryThreadPool $l_runnable
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        break
+    }
+    if (((jgg "jexc") != 0) and (jr_catch $jcid_Exception)) {
+        mut l_e = (jgg "jexc")
+        jgs "jexc" 0
+        jm_put_4__hSOSU (ProgressMidlet__uget_logUtil $this) (jgetf_EXCEPTION (ProgressMidlet__uget_commonStrings $this)) $this (jr_str (jr_lit "jls_e3096899ad3235ac" [101 120 105 116])) $l_e
+        if ((jgg "jexc") != 0) {
+            return 0
+        }
+        loop {
+            jm_process_0 $l_processor
+            if ((jgg "jexc") != 0) {
+                break
+            }
+            break
+        }
+        if (((jgg "jexc") != 0) and (jr_catch $jcid_Exception)) {
+            mut l_e2 = (jgg "jexc")
+            jgs "jexc" 0
+            jm_put_4__hSOSU (ProgressMidlet__uget_logUtil $this) (jgetf_EXCEPTION (ProgressMidlet__uget_commonStrings $this)) $this (jr_str (jr_lit "jls_e3096899ad3235ac" [101 120 105 116])) $l_e
+            if ((jgg "jexc") != 0) {
+                return 0
+            }
+        }
+        if ((jgg "jexc") != 0) {
+            return 0
+        }
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+

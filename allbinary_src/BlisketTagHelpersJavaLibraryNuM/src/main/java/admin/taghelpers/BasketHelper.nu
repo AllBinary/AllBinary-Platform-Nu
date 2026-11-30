@@ -1,0 +1,103 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass BasketHelper extends TagHelper
+# jfield BasketHelper logUtil weblisketSession storeFrontInterface propertiesHashMap pageContext MAX
+# jglobal BasketHelper__sinit int 0
+def BasketHelper__clinit [] {
+    if ((jgg "BasketHelper__sinit") != 0) {
+        return 0
+    }
+    jgs "BasketHelper__sinit" 1
+    TagHelper__clinit
+    return 0
+}
+def BasketHelper__initFields [this: int] {
+    BasketHelper__uset_logUtil $this (LogUtil__s_getInstance_0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    BasketHelper__uset_MAX $this 200
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def BasketHelper__init_2 [this: int, p_hashMap: int, p_pageContext: int] {
+    mut l_hashMap = $p_hashMap
+    mut l_pageContext = $p_pageContext
+    TagHelper__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    BasketHelper__initFields $this
+    BasketHelper__uset_propertiesHashMap $this $l_hashMap
+    BasketHelper__uset_pageContext $this $l_pageContext
+    mut l_storeName = jm_get_1__hS (BasketHelper__uget_propertiesHashMap $this) (jgetf_NAME (StoreFrontData__s_getInstance_0))
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    if ($l_storeName != 0) {
+        BasketHelper__uset_storeFrontInterface $this (StoreFrontFactory__s_getInstance_1__hS $l_storeName)
+        if ((jgg "jexc") != 0) {
+            return 0
+        }
+    }
+    BasketHelper__uset_weblisketSession $this (WeblisketSession__new_2 $l_hashMap $l_pageContext)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def BasketHelper__new_2 [p_hashMap: int, p_pageContext: int] {
+    BasketHelper__clinit
+    mut this = jnew $jcid_BasketHelper $jsize_BasketHelper
+    BasketHelper__init_2 $this $p_hashMap $p_pageContext
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def BasketHelper__m_isBasketEmpty_0 [this: int] {
+    loop {
+        mut l_basket = jm_getBasket_0 (jm_getOrder_0 (BasketHelper__uget_weblisketSession $this))
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        if ((jm_intValue_0 (jm_getNumberOfItems_0 $l_basket)) <= 0) {
+            return 1
+        } else {
+            return 0
+        }
+        break
+    }
+    if (((jgg "jexc") != 0) and (jr_catch $jcid_Exception)) {
+        mut l_e = (jgg "jexc")
+        jgs "jexc" 0
+        if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_SQLTAGSERROR (LogConfigTypeFactory__s_getInstance_0))) != 0) {
+            jm_put_4__hSOSU (BasketHelper__uget_logUtil $this) (jgetf_EXCEPTION (BasketHelper__uget_commonStrings $this)) $this (jr_str (jr_lit "jls_1574b9f78af2ea7e" [105 115 66 97 115 107 101 116 69 109 112 116 121 40 41])) $l_e
+            if ((jgg "jexc") != 0) {
+                return 0
+            }
+        }
+        return 1
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+

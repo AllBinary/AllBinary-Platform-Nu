@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPNu</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPNu</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryNuP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryNuM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryNuM</module>        
+
+        <module>../data/DataTableInterfacesNuM</module>
+        
+        <module>../QueueJavaLibraryNuM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryNuM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryNuM</module>
+
+        <module>../JavaUtilLibraryNuM</module>
+        <module>../NullInitInfoJavaLibraryNuM</module>        
+        <module>../InitInfoJavaLibraryNuM</module>
+        <module>../PreLoaderHttpJavaLibraryNuM</module>
+        
+        <module>../TagsBaseJavaLibraryNuM</module>
+        <module>../CustomLoaderJavaLibraryNuM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryNuM</module>
+        <module>../logic/data/file/FileJavaLibraryNuM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryNuM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryNuM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryNuM</module>
+
+        <module>../VisualStyleJavaLibraryNuM</module>
+
+        <module>../ConfigurationJavaLibraryNuM</module>
+
+        <module>../VisualTransformBaseJavaLibraryNuM</module>
+
+        <module>../CategoryBaseJavaLibraryNuM</module>
+        <module>../CategoryJavaLibraryNuM</module>
+
+        <module>../UserJavaLibraryNuM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryNuM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryNuM</module>
+        <module>../PaymentGatewayJavaLibraryNuM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryNuM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryNuM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryNuM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryNuM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryNuM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryNuM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryNuM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryNuM</module>
+        <module>../data/EntityVisualTransformJavaLibraryNuM</module>
+        <module>../data/EntityUserJavaLibraryNuM</module>
+        <module>../data/EntityWorkflowJavaLibraryNuM</module>
+
+        <module>../SMTPConfigurationJavaLibraryNuM</module>
+        <module>../SMTPBaseJavaLibraryNuM</module>
+
+        <module>../VisualTransformJavaLibraryNuM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryNuM</module>
+        <module>../GatewayJavaLibraryNuM</module>
+        
+        <module>../WorkflowBaseJavaLibraryNuM</module>
+        <module>../WorkflowJavaLibraryNuM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryNuM</module>
+        <module>../BlisketPreVOJavaLibraryNuM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryNuM</module>
+
+        <module>../UserCommerceJavaLibraryNuM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryNuM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryNuM</module>
+        <module>../BlisketBaseJavaLibraryNuM</module>
+
+        <module>../logging/LoggingGAEAllNuM</module>
+        <module>../BlisketJavaLibraryNuM</module>
+        
+    </modules>
+
+</project>
+

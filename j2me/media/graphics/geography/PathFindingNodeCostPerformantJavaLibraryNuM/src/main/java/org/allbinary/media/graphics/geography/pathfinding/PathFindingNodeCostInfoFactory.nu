@@ -1,0 +1,73 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2006 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.pathfinding
+# jclass PathFindingNodeCostInfoFactory extends PathFindingNodeCostInfoFactoryBase
+# jglobal PathFindingNodeCostInfoFactory__sinit int 0
+def PathFindingNodeCostInfoFactory__clinit [] {
+    if ((jgg "PathFindingNodeCostInfoFactory__sinit") != 0) {
+        return 0
+    }
+    jgs "PathFindingNodeCostInfoFactory__sinit" 1
+    PathFindingNodeCostInfoFactoryBase__clinit
+    return 0
+}
+def PathFindingNodeCostInfoFactory__initFields [this: int] {
+    return 0
+}
+def PathFindingNodeCostInfoFactory__init_1 [this: int, p_max: int] {
+    mut l_max = $p_max
+    PathFindingNodeCostInfoFactoryBase__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    PathFindingNodeCostInfoFactory__initFields $this
+    return 0
+}
+def PathFindingNodeCostInfoFactory__new_1 [p_max: int] {
+    PathFindingNodeCostInfoFactory__clinit
+    mut this = jnew $jcid_PathFindingNodeCostInfoFactory $jsize_PathFindingNodeCostInfoFactory
+    PathFindingNodeCostInfoFactory__init_1 $this $p_max
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def PathFindingNodeCostInfoFactory__m_create_5__pOOOLL [this: int, p_geographicMapInterface: int, p_goingToGeographicMapCellPosition: int, p_geographicMapCellPosition: int, p_costFromStart: int, p_costToEnd: int] {
+    mut l_geographicMapInterface = $p_geographicMapInterface
+    mut l_goingToGeographicMapCellPosition = $p_goingToGeographicMapCellPosition
+    mut l_geographicMapCellPosition = $p_geographicMapCellPosition
+    mut l_costFromStart = $p_costFromStart
+    mut l_costToEnd = $p_costToEnd
+    return 0
+}
+def PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO [this: int, p_geographicMapInterface: int, p_comingFromGeographicMapCellPosition: int, p_geographicMapCellPosition: int] {
+    mut l_geographicMapInterface = $p_geographicMapInterface
+    mut l_comingFromGeographicMapCellPosition = $p_comingFromGeographicMapCellPosition
+    mut l_geographicMapCellPosition = $p_geographicMapCellPosition
+    mut l_geographicMapCellType = jm_getCellTypeAt_1__hO $l_geographicMapInterface $l_comingFromGeographicMapCellPosition
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    mut l_geographicMapCellType2 = jm_getCellTypeAt_1__hO $l_geographicMapInterface $l_geographicMapCellPosition
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    mut l_raceTrackGeographicMapCellType = $l_geographicMapCellType
+    mut l_raceTrackGeographicMapCellType2 = $l_geographicMapCellType2
+    return (jladd (jm_getTravelCost_0 $l_raceTrackGeographicMapCellType) (jm_getTravelCost_0 $l_raceTrackGeographicMapCellType2))
+    return 0
+}
+

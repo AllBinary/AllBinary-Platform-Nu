@@ -1,0 +1,63 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info.objectConfig.generator
+# jclass BasicGenerator extends TransformInfoObjectConfigGenerator
+# jfield BasicGenerator logUtil
+# jglobal BasicGenerator__sinit int 0
+def BasicGenerator__clinit [] {
+    if ((jgg "BasicGenerator__sinit") != 0) {
+        return 0
+    }
+    jgs "BasicGenerator__sinit" 1
+    TransformInfoObjectConfigGenerator__clinit
+    return 0
+}
+def BasicGenerator__initFields [this: int] {
+    BasicGenerator__uset_logUtil $this (LogUtil__s_getInstance_0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def BasicGenerator__init_0 [this: int] {
+    TransformInfoObjectConfigGenerator__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    BasicGenerator__initFields $this
+    return 0
+}
+def BasicGenerator__new_0 [] {
+    BasicGenerator__clinit
+    mut this = jnew $jcid_BasicGenerator $jsize_BasicGenerator
+    BasicGenerator__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def BasicGenerator__m_process_1__pS [this: int, p_input: int] {
+    mut l_input = $p_input
+    if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_VIEW (LogConfigTypeFactory__s_getInstance_0))) != 0) {
+        jm_putF_3__hSOS (BasicGenerator__uget_logUtil $this) (jr_str (jr_lit "jls_185f3de5ca119b56" [80 114 111 99 101 115 115 105 110 103])) $this (jgetf_PROCESS (BasicGenerator__uget_commonStrings $this))
+        if ((jgg "jexc") != 0) {
+            return 0
+        }
+    }
+    return $l_input
+    return 0
+}
+

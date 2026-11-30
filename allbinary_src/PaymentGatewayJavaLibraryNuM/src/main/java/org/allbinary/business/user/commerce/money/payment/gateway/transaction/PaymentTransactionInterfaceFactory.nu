@@ -1,0 +1,119 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.gateway.transaction
+# jclass PaymentTransactionInterfaceFactory extends Object
+# jfield PaymentTransactionInterfaceFactory logUtil
+# jglobal PaymentTransactionInterfaceFactory__sinit int 0
+# jglobal PaymentTransactionInterfaceFactory__sv_instance int 0
+def PaymentTransactionInterfaceFactory__sget_instance [] {
+    PaymentTransactionInterfaceFactory__clinit
+    return (jgg "PaymentTransactionInterfaceFactory__sv_instance")
+}
+def PaymentTransactionInterfaceFactory__sset_instance [v: int] {
+    PaymentTransactionInterfaceFactory__clinit
+    jgs "PaymentTransactionInterfaceFactory__sv_instance" $v
+    return $v
+}
+def PaymentTransactionInterfaceFactory__clinit [] {
+    if ((jgg "PaymentTransactionInterfaceFactory__sinit") != 0) {
+        return 0
+    }
+    jgs "PaymentTransactionInterfaceFactory__sinit" 1
+    Object__clinit
+    jgs "PaymentTransactionInterfaceFactory__sv_instance" (PaymentTransactionInterfaceFactory__new_0)
+    return 0
+}
+def PaymentTransactionInterfaceFactory__initFields [this: int] {
+    PaymentTransactionInterfaceFactory__uset_logUtil $this (LogUtil__s_getInstance_0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def PaymentTransactionInterfaceFactory__s_getInstance_0 [] {
+    PaymentTransactionInterfaceFactory__clinit
+    return (PaymentTransactionInterfaceFactory__sget_instance)
+    return 0
+}
+def PaymentTransactionInterfaceFactory__init_0 [this: int] {
+    Object__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    PaymentTransactionInterfaceFactory__initFields $this
+    return 0
+}
+def PaymentTransactionInterfaceFactory__new_0 [] {
+    PaymentTransactionInterfaceFactory__clinit
+    mut this = jnew $jcid_PaymentTransactionInterfaceFactory $jsize_PaymentTransactionInterfaceFactory
+    PaymentTransactionInterfaceFactory__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def PaymentTransactionInterfaceFactory__m_getInstance_1__pO [this: int, p_orderReview: int] {
+    mut l_orderReview = $p_orderReview
+    loop {
+        mut l_gatewayName = jm_getPaymentMethod_0 $l_orderReview
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        if ($l_gatewayName != 0) {
+            mut l_paymentType = jm_get_1__hS (PaymentTypeUtil__s_getInstance_0) $l_gatewayName
+            if ((jgg "jexc") != 0) {
+                break
+            }
+            mut l_paymentTransactionInterfaceFactoryInterface = jm_getPaymentTransactionInterfaceFactoryInterface_0 $l_paymentType
+            if ((jgg "jexc") != 0) {
+                break
+            }
+            mut l_paymentTransactionInterface = jm_getInstance_1__hO $l_paymentTransactionInterfaceFactoryInterface $l_orderReview
+            if ((jgg "jexc") != 0) {
+                break
+            }
+            return $l_paymentTransactionInterface
+        }
+        jthrow (Exception__new_1 (jr_concat (jr_concat (jr_str (jr_lit "jls_984d4bfad8b94149" [70 97 105 108 101 100 32 116 111 32 99 114 101 97 116 101 32 80 97 121 109 101 110 116 84 114 97 110 115 97 99 116 105 111 110 73 110 116 101 114 102 97 99 101 58 32])) (jr_str (jr_lit "jls_e06f78bce2dc8d12" [71 97 116 101 119 97 121 78 97 109 101 32 105 115 58 32]))) $l_gatewayName))
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        break
+    }
+    if (((jgg "jexc") != 0) and (jr_catch $jcid_Exception)) {
+        mut l_e = (jgg "jexc")
+        jgs "jexc" 0
+        if ((jm_contains_1__hU (LogConfigTypes__sget_LOGGING) (jgetf_PAYMENTERROR (LogConfigTypeFactory__s_getInstance_0))) != 0) {
+            mut l_commonStrings = CommonStrings__s_getInstance_0
+            if ((jgg "jexc") != 0) {
+                return 0
+            }
+            jm_put_4__hSOSU (PaymentTransactionInterfaceFactory__uget_logUtil $this) (jr_str (jr_lit "jls_c118278bbcdf8908" [70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 116 101 115 116 32 100 97 116 97])) $this (jgetf_GET_INSTANCE $l_commonStrings) $l_e
+            if ((jgg "jexc") != 0) {
+                return 0
+            }
+        }
+        jthrow $l_e
+        if ((jgg "jexc") != 0) {
+            return 0
+        }
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+

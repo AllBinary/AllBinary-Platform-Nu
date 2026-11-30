@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.modules.admin.store.order.adjust
+# jclass AdjustOrderStoreAdminUser extends User
+# jglobal AdjustOrderStoreAdminUser__sinit int 0
+def AdjustOrderStoreAdminUser__clinit [] {
+    if ((jgg "AdjustOrderStoreAdminUser__sinit") != 0) {
+        return 0
+    }
+    jgs "AdjustOrderStoreAdminUser__sinit" 1
+    User__clinit
+    return 0
+}
+def AdjustOrderStoreAdminUser__initFields [this: int] {
+    return 0
+}
+def AdjustOrderStoreAdminUser__init_0 [this: int] {
+    User__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    AdjustOrderStoreAdminUser__initFields $this
+    return 0
+}
+def AdjustOrderStoreAdminUser__new_0 [] {
+    AdjustOrderStoreAdminUser__clinit
+    mut this = jnew $jcid_AdjustOrderStoreAdminUser $jsize_AdjustOrderStoreAdminUser
+    AdjustOrderStoreAdminUser__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def AdjustOrderStoreAdminUser__init_1 [this: int, p_userHashMap: int] {
+    mut l_userHashMap = $p_userHashMap
+    User__init_1 $this $l_userHashMap
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    AdjustOrderStoreAdminUser__initFields $this
+    return 0
+}
+def AdjustOrderStoreAdminUser__new_1 [p_userHashMap: int] {
+    AdjustOrderStoreAdminUser__clinit
+    mut this = jnew $jcid_AdjustOrderStoreAdminUser $jsize_AdjustOrderStoreAdminUser
+    AdjustOrderStoreAdminUser__init_1 $this $p_userHashMap
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def AdjustOrderStoreAdminUser__m_validateSession_1__pO [this: int, p_weblisketSession: int] {
+    mut l_weblisketSession = $p_weblisketSession
+    User__m_validateSession_1__hO $this $l_weblisketSession
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    jm_updateSession_1__hO $this $l_weblisketSession
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def AdjustOrderStoreAdminUser__m_updateSession_1__pO [this: int, p_weblisketSession: int] {
+    mut l_weblisketSession = $p_weblisketSession
+    jm_setStoreName_1__hU $l_weblisketSession (jm_getPermissions_0 $this)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+

@@ -1,0 +1,66 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass AdvancedRTSProperties extends Object
+# jfield AdvancedRTSProperties shakeListener vibration duration waypointBehaviorBase
+# jglobal AdvancedRTSProperties__sinit int 0
+def AdvancedRTSProperties__clinit [] {
+    if ((jgg "AdvancedRTSProperties__sinit") != 0) {
+        return 0
+    }
+    jgs "AdvancedRTSProperties__sinit" 1
+    Object__clinit
+    return 0
+}
+def AdvancedRTSProperties__initFields [this: int] {
+    return 0
+}
+def AdvancedRTSProperties__s_createPropertiesSimulated_0 [] {
+    AdvancedRTSProperties__clinit
+    return (AdvancedRTSProperties__new_4 (NoShakeAnimationListener__sget_NO_SHAKE_ANIMATION_LISTENER) (AllBinaryNoVibration__sget_NO_VIBRATION) 0 (WaypointBehaviorBase__new_0))
+    return 0
+}
+def AdvancedRTSProperties__s_createProperties_0 [] {
+    AdvancedRTSProperties__clinit
+    return (AdvancedRTSProperties__new_4 (ShakeAnimationListenerFactory__s_getInstance_0) (AllBinaryVibration__s_getInstance_0) (ji ((jm_intValue_0 (jm_getValue_0 (jgetf_VIBRATION (GameConfigurationCentral__s_getInstance_0)))) * 100)) (WaypointBehaviorBase__new_0))
+    return 0
+}
+def AdvancedRTSProperties__init_4 [this: int, p_shakeListener: int, p_vibration: int, p_duration: int, p_waypointBehaviorBase: int] {
+    mut l_shakeListener = $p_shakeListener
+    mut l_vibration = $p_vibration
+    mut l_duration = $p_duration
+    mut l_waypointBehaviorBase = $p_waypointBehaviorBase
+    Object__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    AdvancedRTSProperties__initFields $this
+    AdvancedRTSProperties__uset_shakeListener $this $l_shakeListener
+    AdvancedRTSProperties__uset_vibration $this $l_vibration
+    AdvancedRTSProperties__uset_duration $this $l_duration
+    AdvancedRTSProperties__uset_waypointBehaviorBase $this $l_waypointBehaviorBase
+    return 0
+}
+def AdvancedRTSProperties__new_4 [p_shakeListener: int, p_vibration: int, p_duration: int, p_waypointBehaviorBase: int] {
+    AdvancedRTSProperties__clinit
+    mut this = jnew $jcid_AdvancedRTSProperties $jsize_AdvancedRTSProperties
+    AdvancedRTSProperties__init_4 $this $p_shakeListener $p_vibration $p_duration $p_waypointBehaviorBase
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+

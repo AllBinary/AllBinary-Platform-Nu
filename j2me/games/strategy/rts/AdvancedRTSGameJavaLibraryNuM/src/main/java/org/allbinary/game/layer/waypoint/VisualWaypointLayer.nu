@@ -1,0 +1,80 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.waypoint
+# jclass VisualWaypointLayer extends WaypointLayer
+# jglobal VisualWaypointLayer__sinit int 0
+def VisualWaypointLayer__clinit [] {
+    if ((jgg "VisualWaypointLayer__sinit") != 0) {
+        return 0
+    }
+    jgs "VisualWaypointLayer__sinit" 1
+    WaypointLayer__clinit
+    return 0
+}
+def VisualWaypointLayer__initFields [this: int] {
+    return 0
+}
+def VisualWaypointLayer__init_10 [this: int, p_remoteInfo: int, p_parentLayer: int, p_groupInterface: int, p_rootName: int, p_name: int, p_animationInterfaceFactoryInterface: int, p_proceduralAnimationInterfaceFactoryInterface: int, p_rectangle: int, p_x: int, p_y: int] {
+    mut l_remoteInfo = $p_remoteInfo
+    mut l_parentLayer = $p_parentLayer
+    mut l_groupInterface = $p_groupInterface
+    mut l_rootName = $p_rootName
+    mut l_name = $p_name
+    mut l_animationInterfaceFactoryInterface = $p_animationInterfaceFactoryInterface
+    mut l_proceduralAnimationInterfaceFactoryInterface = $p_proceduralAnimationInterfaceFactoryInterface
+    mut l_rectangle = $p_rectangle
+    mut l_x = $p_x
+    mut l_y = $p_y
+    WaypointLayer__init_10 $this $l_remoteInfo $l_parentLayer $l_groupInterface $l_rootName $l_name $l_animationInterfaceFactoryInterface $l_proceduralAnimationInterfaceFactoryInterface $l_rectangle $l_x $l_y
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    VisualWaypointLayer__initFields $this
+    return 0
+}
+def VisualWaypointLayer__new_10 [p_remoteInfo: int, p_parentLayer: int, p_groupInterface: int, p_rootName: int, p_name: int, p_animationInterfaceFactoryInterface: int, p_proceduralAnimationInterfaceFactoryInterface: int, p_rectangle: int, p_x: int, p_y: int] {
+    VisualWaypointLayer__clinit
+    mut this = jnew $jcid_VisualWaypointLayer $jsize_VisualWaypointLayer
+    VisualWaypointLayer__init_10 $this $p_remoteInfo $p_parentLayer $p_groupInterface $p_rootName $p_name $p_animationInterfaceFactoryInterface $p_proceduralAnimationInterfaceFactoryInterface $p_rectangle $p_x $p_y
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def VisualWaypointLayer__m_createHudPaintable_0 [this: int] {
+    mut l_rtsLayerHudPaintable = WaypointInfoHudPaintableSingleton__s_getInstance_0
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    jm_setBasicColorP_1__hU $l_rtsLayerHudPaintable (jm_getForegroundBasicColor_0 (VisualWaypointLayer__uget_allBinaryGameLayerManagerP $this))
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    jm_setRtsLayer_1__hO $l_rtsLayerHudPaintable $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $l_rtsLayerHudPaintable
+    return 0
+}
+def VisualWaypointLayer__m_getHudPaintable_0 [this: int] {
+    mut l_rtsLayerHudPaintable = WaypointInfoHudPaintableSingleton__s_getInstance_0
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $l_rtsLayerHudPaintable
+    return 0
+}
+

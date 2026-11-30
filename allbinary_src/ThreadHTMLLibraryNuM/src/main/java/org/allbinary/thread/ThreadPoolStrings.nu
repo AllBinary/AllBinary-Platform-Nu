@@ -1,0 +1,75 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.thread
+# jclass ThreadPoolStrings extends Object
+# jfield ThreadPoolStrings ADD_TASK START_TASK COMPLETE_TASK
+# jglobal ThreadPoolStrings__sinit int 0
+# jglobal ThreadPoolStrings__sv_instance int 0
+def ThreadPoolStrings__sget_instance [] {
+    ThreadPoolStrings__clinit
+    return (jgg "ThreadPoolStrings__sv_instance")
+}
+def ThreadPoolStrings__sset_instance [v: int] {
+    ThreadPoolStrings__clinit
+    jgs "ThreadPoolStrings__sv_instance" $v
+    return $v
+}
+def ThreadPoolStrings__clinit [] {
+    if ((jgg "ThreadPoolStrings__sinit") != 0) {
+        return 0
+    }
+    jgs "ThreadPoolStrings__sinit" 1
+    Object__clinit
+    jgs "ThreadPoolStrings__sv_instance" (ThreadPoolStrings__new_0)
+    return 0
+}
+def ThreadPoolStrings__initFields [this: int] {
+    ThreadPoolStrings__uset_ADD_TASK $this (jr_str (jr_lit "jls_cd9c9f4c8ed7797c" [97 100 100 84 97 115 107]))
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    ThreadPoolStrings__uset_START_TASK $this (jr_str (jr_lit "jls_192c2dbbbe1bd7d3" [83 116 97 114 116 101 100 32 84 97 115 107 58 32]))
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    ThreadPoolStrings__uset_COMPLETE_TASK $this (jr_str (jr_lit "jls_466ba0738328ce41" [67 111 109 112 108 101 116 101 100 32 84 97 115 107 58 32]))
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def ThreadPoolStrings__init_0 [this: int] {
+    Object__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return (ThreadPoolStrings__initFields $this)
+}
+def ThreadPoolStrings__new_0 [] {
+    ThreadPoolStrings__clinit
+    mut this = jnew $jcid_ThreadPoolStrings $jsize_ThreadPoolStrings
+    ThreadPoolStrings__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def ThreadPoolStrings__s_getInstance_0 [] {
+    ThreadPoolStrings__clinit
+    return (ThreadPoolStrings__sget_instance)
+    return 0
+}
+

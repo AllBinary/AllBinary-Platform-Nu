@@ -1,0 +1,102 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass GameCanvasRunnable extends GameRunnable
+# jfield GameCanvasRunnable logUtil gameTickDisplayInfoSingleton allBinaryGameCanvas gameTickTimeDelayHelper
+# jglobal GameCanvasRunnable__sinit int 0
+def GameCanvasRunnable__clinit [] {
+    if ((jgg "GameCanvasRunnable__sinit") != 0) {
+        return 0
+    }
+    jgs "GameCanvasRunnable__sinit" 1
+    GameRunnable__clinit
+    return 0
+}
+def GameCanvasRunnable__initFields [this: int] {
+    GameCanvasRunnable__uset_logUtil $this (LogUtil__s_getInstance_0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    GameCanvasRunnable__uset_gameTickDisplayInfoSingleton $this (GameTickDisplayInfoSingleton__s_getInstance_0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    GameCanvasRunnable__uset_gameTickTimeDelayHelper $this (GameTickTimeDelayHelperFactory__s_getInstance_0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def GameCanvasRunnable__init_1 [this: int, p_allBinaryGameCanvas: int] {
+    mut l_allBinaryGameCanvas = $p_allBinaryGameCanvas
+    GameRunnable__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    GameCanvasRunnable__initFields $this
+    GameCanvasRunnable__uset_allBinaryGameCanvas $this $l_allBinaryGameCanvas
+    return 0
+}
+def GameCanvasRunnable__new_1 [p_allBinaryGameCanvas: int] {
+    GameCanvasRunnable__clinit
+    mut this = jnew $jcid_GameCanvasRunnable $jsize_GameCanvasRunnable
+    GameCanvasRunnable__init_1 $this $p_allBinaryGameCanvas
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def GameCanvasRunnable__m_run_0 [this: int] {
+    loop {
+        jm_setStartTime_1__hL (jm_getLoopTimeHelperP_0 (GameCanvasRunnable__uget_allBinaryGameCanvas $this)) (jm_setStartTime_0 (GameCanvasRunnable__uget_gameTickTimeDelayHelper $this))
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        jm_update_0 (GameCanvasRunnable__uget_gameTickDisplayInfoSingleton $this)
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        jm_processGame_0 (GameCanvasRunnable__uget_allBinaryGameCanvas $this)
+        if ((jgg "jexc") != 0) {
+            break
+        }
+        break
+    }
+    if (((jgg "jexc") != 0) and (jr_catch $jcid_Exception)) {
+        mut l_e = (jgg "jexc")
+        jgs "jexc" 0
+        mut l_commonStrings = CommonStrings__s_getInstance_0
+        if ((jgg "jexc") != 0) {
+            return 0
+        }
+        jm_put_4__hSOSU (GameCanvasRunnable__uget_logUtil $this) (jgetf_EXCEPTION $l_commonStrings) $this (jgetf_RUN $l_commonStrings) $l_e
+        if ((jgg "jexc") != 0) {
+            return 0
+        }
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def GameCanvasRunnable__m_processLoopSleep_0 [this: int] {
+    jm_processLoopSleep_0 (GameCanvasRunnable__uget_allBinaryGameCanvas $this)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+

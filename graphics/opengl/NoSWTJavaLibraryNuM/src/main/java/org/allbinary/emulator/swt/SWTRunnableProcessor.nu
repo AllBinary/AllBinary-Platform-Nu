@@ -1,0 +1,66 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.emulator.swt
+# jclass SWTRunnableProcessor extends SWTProcessor
+# jglobal SWTRunnableProcessor__sinit int 0
+# jglobal SWTRunnableProcessor__sv_instanceR int 0
+def SWTRunnableProcessor__sget_instanceR [] {
+    SWTRunnableProcessor__clinit
+    return (jgg "SWTRunnableProcessor__sv_instanceR")
+}
+def SWTRunnableProcessor__sset_instanceR [v: int] {
+    SWTRunnableProcessor__clinit
+    jgs "SWTRunnableProcessor__sv_instanceR" $v
+    return $v
+}
+def SWTRunnableProcessor__clinit [] {
+    if ((jgg "SWTRunnableProcessor__sinit") != 0) {
+        return 0
+    }
+    jgs "SWTRunnableProcessor__sinit" 1
+    SWTProcessor__clinit
+    jgs "SWTRunnableProcessor__sv_instanceR" (SWTRunnableProcessor__new_0)
+    return 0
+}
+def SWTRunnableProcessor__initFields [this: int] {
+    return 0
+}
+def SWTRunnableProcessor__init_0 [this: int] {
+    SWTProcessor__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return (SWTRunnableProcessor__initFields $this)
+}
+def SWTRunnableProcessor__new_0 [] {
+    SWTRunnableProcessor__clinit
+    mut this = jnew $jcid_SWTRunnableProcessor $jsize_SWTRunnableProcessor
+    SWTRunnableProcessor__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def SWTRunnableProcessor__s_getInstance_0 [] {
+    SWTRunnableProcessor__clinit
+    return (SWTRunnableProcessor__sget_instanceR)
+    return 0
+}
+def SWTRunnableProcessor__m_process_1__pO [this: int, p_display: int] {
+    mut l_display = $p_display
+    return 0
+}
+

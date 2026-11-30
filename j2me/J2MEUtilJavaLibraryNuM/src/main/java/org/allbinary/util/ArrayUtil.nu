@@ -1,0 +1,421 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.util
+# jclass ArrayUtil extends Object
+# jfield ArrayUtil mathUtil
+# jglobal ArrayUtil__sinit int 0
+# jglobal ArrayUtil__sv_instance int 0
+def ArrayUtil__sget_instance [] {
+    ArrayUtil__clinit
+    return (jgg "ArrayUtil__sv_instance")
+}
+def ArrayUtil__sset_instance [v: int] {
+    ArrayUtil__clinit
+    jgs "ArrayUtil__sv_instance" $v
+    return $v
+}
+def ArrayUtil__clinit [] {
+    if ((jgg "ArrayUtil__sinit") != 0) {
+        return 0
+    }
+    jgs "ArrayUtil__sinit" 1
+    Object__clinit
+    jgs "ArrayUtil__sv_instance" (ArrayUtil__new_0)
+    return 0
+}
+def ArrayUtil__initFields [this: int] {
+    ArrayUtil__uset_mathUtil $this (MathUtil__s_getInstance_0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def ArrayUtil__init_0 [this: int] {
+    Object__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return (ArrayUtil__initFields $this)
+}
+def ArrayUtil__new_0 [] {
+    ArrayUtil__clinit
+    mut this = jnew $jcid_ArrayUtil $jsize_ArrayUtil
+    ArrayUtil__init_0 $this
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $this
+}
+def ArrayUtil__s_getInstance_0 [] {
+    ArrayUtil__clinit
+    return (ArrayUtil__sget_instance)
+    return 0
+}
+def ArrayUtil__m_copyOf_2__pAI [this: int, p_original: int, p_newLength: int] {
+    mut l_original = $p_original
+    mut l_newLength = $p_newLength
+    return (jm_copyOfType_3__hAIU $this $l_original $l_newLength (jr_classNameOf $l_original))
+    return 0
+}
+def ArrayUtil__m_copyOfType_3__pAIO [this: int, p_original: int, p_newLength: int, p_newType: int] {
+    mut l_original = $p_original
+    mut l_newLength = $p_newLength
+    mut l_newType = $p_newType
+    mut l_copy = jr_newArray $l_newLength
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    jr_arraycopy $l_original 0 $l_copy 0 (jm_min_2__hII (ArrayUtil__uget_mathUtil $this) (jr_alen $l_original) $l_newLength)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $l_copy
+    return 0
+}
+def ArrayUtil__m_copyOfbyte_2__pAI [this: int, p_original: int, p_newLength: int] {
+    mut l_original = $p_original
+    mut l_newLength = $p_newLength
+    mut l_copy = jr_newArray $l_newLength
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    jr_arraycopy $l_original 0 $l_copy 0 (jm_min_2__hII (ArrayUtil__uget_mathUtil $this) (jr_alen $l_original) $l_newLength)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $l_copy
+    return 0
+}
+def ArrayUtil__m_copyOfshort_2__pAI [this: int, p_original: int, p_newLength: int] {
+    mut l_original = $p_original
+    mut l_newLength = $p_newLength
+    mut l_copy = jr_newArray $l_newLength
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    jr_arraycopy $l_original 0 $l_copy 0 (jm_min_2__hII (ArrayUtil__uget_mathUtil $this) (jr_alen $l_original) $l_newLength)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $l_copy
+    return 0
+}
+def ArrayUtil__m_copyOfint_2__pAI [this: int, p_original: int, p_newLength: int] {
+    mut l_original = $p_original
+    mut l_newLength = $p_newLength
+    mut l_copy = jr_newArray $l_newLength
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    jr_arraycopy $l_original 0 $l_copy 0 (jm_min_2__hII (ArrayUtil__uget_mathUtil $this) (jr_alen $l_original) $l_newLength)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $l_copy
+    return 0
+}
+def ArrayUtil__m_copyOflong_2__pAI [this: int, p_original: int, p_newLength: int] {
+    mut l_original = $p_original
+    mut l_newLength = $p_newLength
+    mut l_copy = jr_newArray $l_newLength
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    jr_arraycopy $l_original 0 $l_copy 0 (jm_min_2__hII (ArrayUtil__uget_mathUtil $this) (jr_alen $l_original) $l_newLength)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $l_copy
+    return 0
+}
+def ArrayUtil__m_copyOfchar_2__pAI [this: int, p_original: int, p_newLength: int] {
+    mut l_original = $p_original
+    mut l_newLength = $p_newLength
+    mut l_copy = jr_newArray $l_newLength
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    jr_arraycopy $l_original 0 $l_copy 0 (jm_min_2__hII (ArrayUtil__uget_mathUtil $this) (jr_alen $l_original) $l_newLength)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $l_copy
+    return 0
+}
+def ArrayUtil__m_copyOffloat_2__pAI [this: int, p_original: int, p_newLength: int] {
+    mut l_original = $p_original
+    mut l_newLength = $p_newLength
+    mut l_copy = jr_newArray $l_newLength
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    jr_arraycopy $l_original 0 $l_copy 0 (jm_min_2__hII (ArrayUtil__uget_mathUtil $this) (jr_alen $l_original) $l_newLength)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $l_copy
+    return 0
+}
+def ArrayUtil__m_copyOfdouble_2__pAI [this: int, p_original: int, p_newLength: int] {
+    mut l_original = $p_original
+    mut l_newLength = $p_newLength
+    mut l_copy = jr_newArray $l_newLength
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    jr_arraycopy $l_original 0 $l_copy 0 (jm_min_2__hII (ArrayUtil__uget_mathUtil $this) (jr_alen $l_original) $l_newLength)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $l_copy
+    return 0
+}
+def ArrayUtil__m_copyOfboolean_2__pAI [this: int, p_original: int, p_newLength: int] {
+    mut l_original = $p_original
+    mut l_newLength = $p_newLength
+    mut l_copy = jr_newArray $l_newLength
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    jr_arraycopy $l_original 0 $l_copy 0 (jm_min_2__hII (ArrayUtil__uget_mathUtil $this) (jr_alen $l_original) $l_newLength)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return $l_copy
+    return 0
+}
+def ArrayUtil__m_reverse_1__pA [this: int, p_intArray: int] {
+    mut l_intArray = $p_intArray
+    mut l_length = ji ((jr_alen $l_intArray) - 1)
+    mut l_temp = 0
+    mut l_size = jidiv $l_length 2
+    if true {
+        mut l_index = 0
+        mut jfirst_N70021 = true
+        loop {
+            if (not $jfirst_N70021) {
+                $l_index = ji ($l_index + 1)
+            }
+            $jfirst_N70021 = false
+            if (not ($l_index <= $l_size)) {
+                break
+            }
+            $l_temp = jr_aget $l_intArray $l_index
+            if ((jgg "jexc") != 0) {
+                break
+            }
+            jr_aset $l_intArray $l_index (jr_aget $l_intArray (ji ($l_length - $l_index)))
+            if ((jgg "jexc") != 0) {
+                break
+            }
+            jr_aset $l_intArray (ji ($l_length - $l_index)) $l_temp
+            if ((jgg "jexc") != 0) {
+                break
+            }
+        }
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def ArrayUtil__m_flip_3__pAII [this: int, p_intArray: int, p_width: int, p_height: int] {
+    mut l_intArray = $p_intArray
+    mut l_width = $p_width
+    mut l_height = $p_height
+    mut l_length = ji ($l_height - 1)
+    mut l_temp = 0
+    mut l_index = 0
+    mut l_rowIndex = 0
+    if true {
+        mut l_y = 0
+        mut jfirst_N70424 = true
+        loop {
+            if (not $jfirst_N70424) {
+                $l_y = ji ($l_y + 1)
+            }
+            $jfirst_N70424 = false
+            if (not ($l_y <= (jidiv $l_length 2))) {
+                break
+            }
+            if true {
+                mut l_x = 0
+                mut jfirst_N70432 = true
+                loop {
+                    if (not $jfirst_N70432) {
+                        $l_x = ji ($l_x + 1)
+                    }
+                    $jfirst_N70432 = false
+                    if (not ($l_x < $l_width)) {
+                        break
+                    }
+                    $l_rowIndex = ji ((ji ($l_length - $l_y)) * $l_width)
+                    $l_index = ji ($l_x + (ji ($l_y * $l_width)))
+                    $l_temp = jr_aget $l_intArray $l_index
+                    if ((jgg "jexc") != 0) {
+                        break
+                    }
+                    jr_aset $l_intArray $l_index (jr_aget $l_intArray (ji ($l_rowIndex + $l_x)))
+                    if ((jgg "jexc") != 0) {
+                        break
+                    }
+                    jr_aset $l_intArray (ji ($l_rowIndex + $l_x)) $l_temp
+                    if ((jgg "jexc") != 0) {
+                        break
+                    }
+                }
+            }
+            if ((jgg "jexc") != 0) {
+                break
+            }
+        }
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return 0
+}
+def ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA [this: int, p_twoDimensionalIntArray: int] {
+    mut l_twoDimensionalIntArray = $p_twoDimensionalIntArray
+    mut l_stringBuffer = StringMaker__new_0
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    mut l_commonSeps = CommonSeps__s_getInstance_0
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    mut l_endIndex = jr_alen $l_twoDimensionalIntArray
+    mut l_endIndex2 = jr_alen (jr_aget $l_twoDimensionalIntArray 0)
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    if true {
+        mut l_index = 0
+        mut jfirst_N71144 = true
+        loop {
+            if (not $jfirst_N71144) {
+                $l_index = ji ($l_index + 1)
+            }
+            $jfirst_N71144 = false
+            if (not ($l_index < $l_endIndex)) {
+                break
+            }
+            jm_append_1__hS $l_stringBuffer (jgetf_BRACE_OPEN $l_commonSeps)
+            if ((jgg "jexc") != 0) {
+                break
+            }
+            if true {
+                mut l_index2 = 0
+                mut jfirst_N71191 = true
+                loop {
+                    if (not $jfirst_N71191) {
+                        $l_index2 = ji ($l_index2 + 1)
+                    }
+                    $jfirst_N71191 = false
+                    if (not ($l_index2 < $l_endIndex2)) {
+                        break
+                    }
+                    jm_appendint_1__hU $l_stringBuffer (ji (jr_aget (jr_aget $l_twoDimensionalIntArray $l_index) $l_index2))
+                    if ((jgg "jexc") != 0) {
+                        break
+                    }
+                    jm_append_1__hS $l_stringBuffer (jgetf_COMMA_SEP $l_commonSeps)
+                    if ((jgg "jexc") != 0) {
+                        break
+                    }
+                }
+            }
+            if ((jgg "jexc") != 0) {
+                break
+            }
+            jm_append_1__hS $l_stringBuffer (jgetf_BRACE_CLOSE $l_commonSeps)
+            if ((jgg "jexc") != 0) {
+                break
+            }
+            jm_append_1__hS $l_stringBuffer (jgetf_NEW_LINE $l_commonSeps)
+            if ((jgg "jexc") != 0) {
+                break
+            }
+        }
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return (jm_toString_0 $l_stringBuffer)
+    return 0
+}
+def ArrayUtil__m_toStringFromObjectArray_1__pA [this: int, p_objectArray: int] {
+    mut l_objectArray = $p_objectArray
+    mut l_stringBuffer = StringMaker__new_0
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    mut l_commonSeps = CommonSeps__s_getInstance_0
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    if true {
+        mut l_index = 0
+        mut jfirst_N71693 = true
+        loop {
+            if (not $jfirst_N71693) {
+                $l_index = ji ($l_index + 1)
+            }
+            $jfirst_N71693 = false
+            if (not ($l_index < (jr_alen $l_objectArray))) {
+                break
+            }
+            jm_append_1__hS $l_stringBuffer (jm_toString_1__hO (StringUtil__s_getInstance_0) (jr_aget $l_objectArray $l_index))
+            if ((jgg "jexc") != 0) {
+                break
+            }
+            jm_append_1__hS $l_stringBuffer (jgetf_COMMA_SEP $l_commonSeps)
+            if ((jgg "jexc") != 0) {
+                break
+            }
+        }
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return (jm_toString_0 $l_stringBuffer)
+    return 0
+}
+def ArrayUtil__m_toStringFromByteArray_1__pA [this: int, p_byteArray: int] {
+    mut l_byteArray = $p_byteArray
+    mut l_stringBuffer = StringMaker__new_0
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    mut l_commonSeps = CommonSeps__s_getInstance_0
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    if true {
+        mut l_index = 0
+        mut jfirst_N72073 = true
+        loop {
+            if (not $jfirst_N72073) {
+                $l_index = ji ($l_index + 1)
+            }
+            $jfirst_N72073 = false
+            if (not ($l_index < (jr_alen $l_byteArray))) {
+                break
+            }
+            jm_appendbyte_1__hI $l_stringBuffer (jr_aget $l_byteArray $l_index)
+            if ((jgg "jexc") != 0) {
+                break
+            }
+            jm_append_1__hS $l_stringBuffer (jgetf_COMMA_SEP $l_commonSeps)
+            if ((jgg "jexc") != 0) {
+                break
+            }
+        }
+    }
+    if ((jgg "jexc") != 0) {
+        return 0
+    }
+    return (jm_toString_0 $l_stringBuffer)
+    return 0
+}
+
