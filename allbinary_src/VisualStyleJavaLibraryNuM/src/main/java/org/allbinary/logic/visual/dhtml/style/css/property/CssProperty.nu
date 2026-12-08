@@ -76,7 +76,7 @@ def CssProperty__init_b_1 [this: int, p_node: int] {
             return 0
         }
     }
-    mut l_propertyValuesNode = DomSearchHelper__s_getNode_2__hUU (jgetf_VALUES (CssPropertyData__s_getInstance_0)) (jm_getChildNodes_0 $l_node)
+    mut l_propertyValuesNode = DomSearchHelper__s_getNode_2__hSU (jgetf_VALUES (CssPropertyData__s_getInstance_0)) (jm_getChildNodes_0 $l_node)
     if ((jgg "jexc") != 0) {
         return 0
     }

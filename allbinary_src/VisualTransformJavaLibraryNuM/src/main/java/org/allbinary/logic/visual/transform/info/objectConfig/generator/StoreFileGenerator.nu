@@ -68,7 +68,7 @@ def StoreFileGenerator__init_1 [this: int, p_transformInfoInterface: int] {
     if ((jgg "jexc") != 0) {
         return 0
     }
-    mut l_fileName = jm_get_1__hU (jm_getPropertiesHashMap_0 $l_httpTransformInfoInterface) (jgetf_FILE (InputOutputTypeData__s_getInstance_0))
+    mut l_fileName = jm_get_1__hS (jm_getPropertiesHashMap_0 $l_httpTransformInfoInterface) (jgetf_FILE (InputOutputTypeData__s_getInstance_0))
     if ((jgg "jexc") != 0) {
         return 0
     }

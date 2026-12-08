@@ -472,12 +472,12 @@ def ImageCopyUtil__m_createImageScale_3__pODZ [this: int, p_originalImage: int, 
         }
         if true {
             mut l_i = 0
-            mut jfirst_N91542 = true
+            mut jfirst_N91548 = true
             loop {
-                if (not $jfirst_N91542) {
+                if (not $jfirst_N91548) {
                     $l_i = ji ($l_i + 1)
                 }
-                $jfirst_N91542 = false
+                $jfirst_N91548 = false
                 if (not ($l_i < $l_height)) {
                     break
                 }
@@ -492,23 +492,23 @@ def ImageCopyUtil__m_createImageScale_3__pODZ [this: int, p_originalImage: int, 
         }
         if true {
             mut l_index = $l_halfWidthDelta
-            mut jfirst_N91692 = true
+            mut jfirst_N91698 = true
             loop {
-                if (not $jfirst_N91692) {
+                if (not $jfirst_N91698) {
                     $l_index = ji ($l_index + 1)
                 }
-                $jfirst_N91692 = false
+                $jfirst_N91698 = false
                 if (not ($l_index < $l_width)) {
                     break
                 }
                 if true {
                     mut l_index2 = $l_halfHeightDelta
-                    mut jfirst_N91700 = true
+                    mut jfirst_N91706 = true
                     loop {
-                        if (not $jfirst_N91700) {
+                        if (not $jfirst_N91706) {
                             $l_index2 = ji ($l_index2 + 1)
                         }
-                        $jfirst_N91700 = false
+                        $jfirst_N91706 = false
                         if (not ($l_index2 < $l_height)) {
                             break
                         }
@@ -563,12 +563,12 @@ def ImageCopyUtil__m_createImageScale_3__pODZ [this: int, p_originalImage: int, 
         }
         if true {
             mut l_i = 0
-            mut jfirst_N90388 = true
+            mut jfirst_N90394 = true
             loop {
-                if (not $jfirst_N90388) {
+                if (not $jfirst_N90394) {
                     $l_i = ji ($l_i + 1)
                 }
-                $jfirst_N90388 = false
+                $jfirst_N90394 = false
                 if (not ($l_i < $l_height)) {
                     break
                 }
@@ -583,23 +583,23 @@ def ImageCopyUtil__m_createImageScale_3__pODZ [this: int, p_originalImage: int, 
         }
         if true {
             mut l_index = $l_halfWidthDelta
-            mut jfirst_N90538 = true
+            mut jfirst_N90544 = true
             loop {
-                if (not $jfirst_N90538) {
+                if (not $jfirst_N90544) {
                     $l_index = ji ($l_index + 1)
                 }
-                $jfirst_N90538 = false
+                $jfirst_N90544 = false
                 if (not ($l_index < $l_width)) {
                     break
                 }
                 if true {
                     mut l_index2 = $l_halfHeightDelta
-                    mut jfirst_N90546 = true
+                    mut jfirst_N90552 = true
                     loop {
-                        if (not $jfirst_N90546) {
+                        if (not $jfirst_N90552) {
                             $l_index2 = ji ($l_index2 + 1)
                         }
-                        $jfirst_N90546 = false
+                        $jfirst_N90552 = false
                         if (not ($l_index2 < $l_height)) {
                             break
                         }

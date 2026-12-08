@@ -116,7 +116,7 @@ def BasicWeblisketSession__m_setTimeout_1__pS [this: int, p_value: int] {
 }
 def BasicWeblisketSession__m_setStoreName_1__pS [this: int, p_value: int] {
     mut l_value = $p_value
-    jm_setAttribute_2__hUS (BasicWeblisketSession__uget_session $this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) $l_value
+    jm_setAttribute_2__hSS (BasicWeblisketSession__uget_session $this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) $l_value
     if ((jgg "jexc") != 0) {
         return 0
     }
@@ -151,7 +151,7 @@ def BasicWeblisketSession__m_getTimeout_0 [this: int] {
     return 0
 }
 def BasicWeblisketSession__m_getStoreName_0 [this: int] {
-    return (jm_getAttribute_1__hU (BasicWeblisketSession__uget_session $this) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
+    return (jm_getAttribute_1__hS (BasicWeblisketSession__uget_session $this) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
     return 0
 }
 def BasicWeblisketSession__m_setAuthenticated_1__pZ [this: int, p_value: int] {

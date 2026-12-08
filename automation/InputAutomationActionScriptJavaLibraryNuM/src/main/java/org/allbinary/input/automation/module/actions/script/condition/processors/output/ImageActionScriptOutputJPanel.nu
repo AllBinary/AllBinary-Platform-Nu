@@ -479,12 +479,12 @@ def ImageActionScriptOutputJPanel_3__new_1 [p_jouter: int] {
     return $this
 }
 def ImageActionScriptOutputJPanel_3__m_getSize_0 [this: int] {
-    return (jr_alen (jgg "l_strings"))
+    return (jr_alen $l_strings)
     return 0
 }
 def ImageActionScriptOutputJPanel_3__m_getElementAt_1__pI [this: int, p_i: int] {
     mut l_i = $p_i
-    return (jr_aget (jgg "l_strings") $l_i)
+    return (jr_aget $l_strings $l_i)
     return 0
 }
 # jclass ImageActionScriptOutputJPanel_4 extends ActionListener

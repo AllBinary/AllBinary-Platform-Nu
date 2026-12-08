@@ -332,8 +332,8 @@ def MusicManager__m_stop_0 [this: int] {
         if ((jgg "jexc") != 0) {
             return 0
         }
-        if ((jgg "l_currentSongSound") != (NoSound__s_getInstance_0)) {
-            $l_resource = jm_getResource_0 (jgg "l_currentSongSound")
+        if ($l_currentSongSound != (NoSound__s_getInstance_0)) {
+            $l_resource = jm_getResource_0 $l_currentSongSound
             if ((jgg "jexc") != 0) {
                 return 0
             }

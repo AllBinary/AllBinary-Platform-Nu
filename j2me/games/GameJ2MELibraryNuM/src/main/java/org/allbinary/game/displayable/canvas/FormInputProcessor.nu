@@ -79,7 +79,7 @@ def FormInputProcessor__m_keyPressedByDevice_2__pII [this: int, p_keyCode: int, 
     mut l_keyCode = $p_keyCode
     mut l_deviceId = $p_deviceId
     loop {
-        PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hU (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory $this))) $l_keyCode) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory $this))) $l_deviceId)) $this (jgetf_KEY_PRESSED (FormInputProcessor__uget_gameInputStrings $this))
+        PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory $this))) $l_keyCode) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory $this))) $l_deviceId)) $this (jgetf_KEY_PRESSED (FormInputProcessor__uget_gameInputStrings $this))
         if ((jgg "jexc") != 0) {
             break
         }
@@ -120,7 +120,7 @@ def FormInputProcessor__m_keyReleasedByDevice_3__pOII [this: int, p_canvas: int,
             break
         }
         if ((jm_isEnter_1__hO (FormInputProcessor__uget_platformKeyFactory $this) $l_input) != 0) {
-            PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hU (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory $this))) $l_keyCode) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory $this))) $l_deviceId)) $this (jgetf_KEY_RELEASED (FormInputProcessor__uget_gameInputStrings $this))
+            PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (StringMaker__new_0) (jgetf_KEY_CODE_LABEL (FormInputProcessor__uget_inputFactory $this))) $l_keyCode) (jgetf_SPACE (CommonSeps__s_getInstance_0))) (jgetf_DEVICE_ID_LABEL (FormInputProcessor__uget_inputFactory $this))) $l_deviceId)) $this (jgetf_KEY_RELEASED (FormInputProcessor__uget_gameInputStrings $this))
             if ((jgg "jexc") != 0) {
                 break
             }

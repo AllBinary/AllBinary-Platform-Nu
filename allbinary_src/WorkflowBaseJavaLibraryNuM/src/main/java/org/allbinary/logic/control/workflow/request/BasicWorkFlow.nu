@@ -50,7 +50,7 @@ def BasicWorkFlow__init_0 [this: int] {
     if ((jgg "jexc") != 0) {
         return 0
     }
-    mut l_workFlowNode = jm_createElement_1__hU (BasicWorkFlow__uget_workFlowDoc $this) (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0))
+    mut l_workFlowNode = jm_createElement_1__hS (BasicWorkFlow__uget_workFlowDoc $this) (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0))
     if ((jgg "jexc") != 0) {
         return 0
     }
@@ -229,7 +229,7 @@ def BasicWorkFlow__m_toXmlNode_1__pO [this: int, p_document: int] {
         if ((jgg "jexc") != 0) {
             break
         }
-        mut l_node = jm_createElement_1__hU $l_document (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0))
+        mut l_node = jm_createElement_1__hS $l_document (jgetf_WORKFLOW (WorkFlowData__s_getInstance_0))
         if ((jgg "jexc") != 0) {
             break
         }

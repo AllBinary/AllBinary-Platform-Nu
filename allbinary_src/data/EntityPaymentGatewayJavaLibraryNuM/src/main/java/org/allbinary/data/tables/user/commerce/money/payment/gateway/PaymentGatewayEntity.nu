@@ -492,7 +492,7 @@ def PaymentGatewayEntity__m_createTableStatement_0 [this: int] {
     if ((jgg "jexc") != 0) {
         return 0
     }
-    jm_append_1__hU $l_stringBuffer (jgetf_NAME (StoreFrontData__s_getInstance_0))
+    jm_append_1__hS $l_stringBuffer (jgetf_NAME (StoreFrontData__s_getInstance_0))
     if ((jgg "jexc") != 0) {
         return 0
     }

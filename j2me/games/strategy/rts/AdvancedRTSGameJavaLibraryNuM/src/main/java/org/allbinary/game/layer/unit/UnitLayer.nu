@@ -1240,7 +1240,7 @@ def UnitLayer__m_fireOrMove_0 [this: int] {
             return 0
         }
     } else {
-        jm_update_2__hUU (UnitLayer__uget_captionAnimationHelper $this) (jgetf_FIRE (CommonPhoneStrings__s_getInstance_0)) (jgetf_RED (UnitLayer__uget_basicColorFactory $this))
+        jm_update_2__hSU (UnitLayer__uget_captionAnimationHelper $this) (jgetf_FIRE (CommonPhoneStrings__s_getInstance_0)) (jgetf_RED (UnitLayer__uget_basicColorFactory $this))
         if ((jgg "jexc") != 0) {
             return 0
         }

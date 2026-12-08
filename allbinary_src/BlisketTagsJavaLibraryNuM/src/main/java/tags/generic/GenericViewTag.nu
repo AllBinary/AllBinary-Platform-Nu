@@ -67,7 +67,7 @@ def GenericViewTag__m_setOutput_1__pS [this: int, p_value: int] {
 def GenericViewTag__m_setFile_1__pS [this: int, p_value: int] {
     mut l_value = $p_value
     GenericViewTag__uset_file $this $l_value
-    jm_put_2__hUS (jm_getPropertiesHashMap_0 $this) (jgetf_FILE (InputOutputTypeData__s_getInstance_0)) (GenericViewTag__uget_file $this)
+    jm_put_2__hSS (jm_getPropertiesHashMap_0 $this) (jgetf_FILE (InputOutputTypeData__s_getInstance_0)) (GenericViewTag__uget_file $this)
     if ((jgg "jexc") != 0) {
         return 0
     }

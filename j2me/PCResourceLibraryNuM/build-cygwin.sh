@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Checks the Nu (Nushell) files the Nu converter generated. The Nu files are the Goose converter's output translated to
+# Own converter and runtime (2026-12): the Nu files now come from the Nu converter's own XSL (converter/nu),
+# not from the Goose output translated as said below, and the runtime class files in worknu J2SEForNuLibraryNuM are
+# Nu source (the Goose route that first made them is retired: planned_language_build/nu/retired_goose_route).
+# Checks the Nu (Nushell) files the Nu converter generated. The Nu files were once the Goose converter's output translated to
 # Nu, so a project is one program like Goose: the hand written runtime, the Nu sources of the dependencies
 # (META-INF/nu/src of their jars) and this project are copied to one tree and NuProgramGenerator writes jprogram.nu (class
 # ids, every def, method dispatchers, field accessors, and stubs for classes of dependencies Maven does not add, which are
@@ -11,6 +14,8 @@
 #   undefined function would only fail when it runs),
 # - nu runs the program (the heap, the globals and every static initializer); it must end with "Nu program initialized".
 #   A static initializer that leaves a Java exception is reported, not a failure (like GNU Awk's run).
+#   Tier 3 (2026-12-08): each one left prints "Nu static initializer X__clinit left exception E (reset)" and the run must
+#   print "Nu static initializers run: N (K left an exception)" (a missing count line fails the module).
 # Nu always runs with --no-config-file (no user config or history is read or written).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
@@ -172,8 +177,11 @@ if [ "$errors" = "0" ]; then
     run_status=$?
     output="$(cat run.out run.out.err 2>/dev/null | tr -d '\r')"
     cp run.out "$object_dir/run.out"
-    echo "$output" | tail -60
-    if [ "$run_status" != "0" ] || ! echo "$output" | grep -q '^Nu program initialized$'; then
+    # Tier 3: every static initializer line (the reset lines and the count line) in full, the rest as its tail
+    echo "$output" | grep -E '^Nu static initializer'
+    echo "$output" | grep -v -E '^Nu static initializer' | tail -60
+    if [ "$run_status" != "0" ] || ! echo "$output" | grep -q '^Nu program initialized$' || ! echo "$output" | grep -q -E '^Nu static initializers run: [0-9]+ \([0-9]+ left an exception\)$'; then
+        echo "Nu static initializer run failed: $artifact (exit $run_status)"
         errors=$((errors + 1))
     fi
 fi

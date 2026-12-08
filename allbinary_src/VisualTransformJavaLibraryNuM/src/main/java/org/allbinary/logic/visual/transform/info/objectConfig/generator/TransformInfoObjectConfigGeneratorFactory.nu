@@ -83,7 +83,7 @@ def TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO [this: int, p
     }
     if ((($l_type == 0) or ((jm_compareTo_1__hS $l_type (jgetf_RESPONSE (InputOutputTypeData__s_getInstance_0))) == 0)) or ((jm_isChild_0 $l_transformInfoInterface) != 0)) {
         return (BasicGenerator__new_0)
-    } else if ((jm_compareTo_1__hU $l_type (jgetf_FILE (InputOutputTypeData__s_getInstance_0))) == 0) {
+    } else if ((jm_compareTo_1__hS $l_type (jgetf_FILE (InputOutputTypeData__s_getInstance_0))) == 0) {
         return (StoreFileGenerator__new_1 $l_transformInfoInterface)
     } else {
         jthrow (Exception__new_1 (jr_str (jr_lit "jls_55d2310d9dda6c6d" [78 111 32 83 117 99 104 32 84 114 97 110 115 102 111 114 109 73 110 102 111 79 98 106 101 99 116 67 111 110 102 105 103 71 101 110 101 114 97 116 111 114 32 84 121 112 101])))

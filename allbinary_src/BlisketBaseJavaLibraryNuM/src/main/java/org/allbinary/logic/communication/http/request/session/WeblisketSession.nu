@@ -58,7 +58,7 @@ def WeblisketSession__init_b_2 [this: int, p_hashMap: int, p_httpServletRequest:
         return 0
     }
     if ((jm_getStoreName_0 $this) == 0) {
-        jm_setStoreName_1__hO $this (jm_get_1__hU $l_propertiesHashMap (jgetf_NAME (StoreFrontData__s_getInstance_0)))
+        jm_setStoreName_1__hO $this (jm_get_1__hS $l_propertiesHashMap (jgetf_NAME (StoreFrontData__s_getInstance_0)))
         if ((jgg "jexc") != 0) {
             return 0
         }
@@ -135,7 +135,7 @@ def WeblisketSession__m_setTimeout_1__pS [this: int, p_value: int] {
 }
 def WeblisketSession__m_setStoreName_1__pS [this: int, p_value: int] {
     mut l_value = $p_value
-    jm_setAttribute_2__hUS (WeblisketSession__uget_session $this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) $l_value
+    jm_setAttribute_2__hSS (WeblisketSession__uget_session $this) (jgetf_NAME (StoreFrontData__s_getInstance_0)) $l_value
     if ((jgg "jexc") != 0) {
         return 0
     }
@@ -170,7 +170,7 @@ def WeblisketSession__m_getTimeout_0 [this: int] {
     return 0
 }
 def WeblisketSession__m_getStoreName_0 [this: int] {
-    return (jm_getAttribute_1__hU (WeblisketSession__uget_session $this) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
+    return (jm_getAttribute_1__hS (WeblisketSession__uget_session $this) (jgetf_NAME (StoreFrontData__s_getInstance_0)))
     return 0
 }
 def WeblisketSession__m_getRole_0 [this: int] {
